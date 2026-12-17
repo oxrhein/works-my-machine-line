@@ -7,8 +7,7 @@
 An entry for the make.fun bounty
 "Works on My Machine: The Funniest One-Line AI Excuse":
 https://make.fun/c/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8
-(bounty page:
-https://make.fun/bounty/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8)
+([bounty page](https://make.fun/bounty/u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8))
 
 ## The line
 
